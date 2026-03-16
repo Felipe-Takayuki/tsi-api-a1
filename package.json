@@ -2,12 +2,12 @@
   "name": "tsi-api-a1",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "tarefas.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "ts-node src/server main",
+    "dev": "ts-node src/tarefas main",
     "build": "tsc",
-    "start": "node dist/server.js"
+    "start": "node dist/tarefas.js"
   },
   "repository": {
     "type": "git",
