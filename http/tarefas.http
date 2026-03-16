@@ -1,0 +1,24 @@
+@url = http://localhost:3000/tarefas
+GET {{url}}
+
+### 
+GET {{url}}/3
+
+### 
+POST {{url}}
+Content-Type: application/json
+
+{
+    "titulo": "vetor"
+}
+
+### 
+PUT {{url}}/1
+Content-Type: application/json
+
+{
+    "concluida": false
+}
+
+### 
+DELETE {{url}}/1
